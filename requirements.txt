@@ -1,0 +1,17 @@
+# Ядро
+numpy
+pandas
+polars
+pyarrow
+scikit-learn
+
+# Градиентный бустинг
+catboost
+lightgbm
+xgboost
+
+# Нейросетевые ветки
+torch
+
+# Интерпретация
+shap
